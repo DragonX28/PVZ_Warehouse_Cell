@@ -1,5 +1,5 @@
 # Генератор меток склада пвз OZON/WB
-
+![Главное окно](https://github.com/DragonX28/PVZ_Warehouse_Cell/blob/main/screenshoot/1497-F9-D3-E630-4-E3-C-84-B1-2-BA220558-C33.png)
 **Профессиональный инструмент для быстрого создания меток ячеек склада**  
 *Работает с OZON, Wildberries и другими маркетплейсами*
 
